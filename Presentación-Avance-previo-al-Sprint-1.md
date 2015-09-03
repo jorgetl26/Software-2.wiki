@@ -49,7 +49,7 @@ Foto 3
 | 10 | i. Gestionar veterinarios por razas de perro | Planeado | 3 | 3 | 3 | 3 | 4 | 7 | Elegir la opción veterinarias y consultar por una de ellas. | El usuario podrá ver las veterinarias que contraten nuestro servicio. Se mostrará el nombre de la veterinaria con logo, un link a la pagina de facebook o pagina web, numero telefonico, correo, dirección. |
 | 11 | j. Gestionar empresas de paseo | Planeado | 3 | 3 | 3 | 3 | 4 | 5 | Elegir la opción Paseo y consultar por alguna empresa de Paseos. | El usuario podrá ver las empresas de paseo de perros que contraten nuestro servicio. Se mostrará el nombre de la empresa con el logo, un link a la pagina de facebook o pagina web, numero telefonico, correo, dirección. |
 
-6. Sprint Planning Chart (100%)
+5. Sprint Planning Chart (100%)
 -------------------------------------------------------------------------------------------------------
 
 | Integrantes:| Rol | Dias Disponibles para el presente Sprint (2 Semanas)
@@ -63,7 +63,7 @@ Considerando que cada integrante trabajará 2 horas diarias se obtiene 48 horas 
 Condierando además que 1 punto equivale a 4 horas. Por regla de tres simple obtenemos que nuestra velocidad o capacidad de puntos por sprint es de 12 puntos.
 
 
-5. Sprint Backlog Inicial (100%)
+6. Sprint Backlog Inicial (100%)
 -------------------------------------------------------------------------------------------------------
 
 
@@ -80,11 +80,11 @@ Condierando además que 1 punto equivale a 4 horas. Por regla de tres simple obt
 
 
 
-8. Prototipos
+7. Prototipos
 -------------------------------------------------------------------------------------------------------
 
 [Prototipos](https://drive.google.com/file/d/0B2xtZ4DVwH7XMXRoOVpQTGx1RG8/view?usp=sharing "Prototipos")
 
-9. Diagramas de caso de uso
+8. Diagramas de caso de uso
 -------------------------------------------------------------------------------------------------------
 ![DCUS](http://i.imgur.com/NNTgooP.png)
