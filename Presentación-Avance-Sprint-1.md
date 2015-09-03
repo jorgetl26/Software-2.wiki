@@ -67,4 +67,8 @@ Proyecto Software 2 Grupo 3 Dog Love
 | Gianfranco Salvatierra | (Scrum Team) | 8 |
 |  | Total | 24 |
 
+8. Prototipos
+-------------------------------------------------------------------------------------------------------
+
+![Prototipos](https://drive.google.com/open?id=0B6D0FYwGnWCpU2pYUDV0TUFqanc "Prototipos")
 
