@@ -60,6 +60,8 @@ Foto 3
 |  | Total | 15 |
 
 Considerando que cada integrante trabajará 2 horas diarias se tiene:
+***
+
 48 horas grupales ----> x
 4 puntos          ----> 1 punto
 Obtenemos que podemos trabajar en 12 puntos por sprint
