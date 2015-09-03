@@ -55,3 +55,16 @@ Proyecto Software 2 Grupo 3 Dog Love
 | Hacer frontend de ingresar al sistema |2 | Tomar horas planificadas para la capacitación. |
 | Hacer backend de ingresar al sistema | 2 | Tomar horas planificadas para la capacitación. |
 | Investigar logueo con facebook |2 | Tomar horas planificadas para la capacitación. |
+
+
+6. Sprint Planning Chart (100%)
+-------------------------------------------------------------------------------------------------------
+
+| Integrantes:| Rol | Dias Disponibles para el presente Sprint
+| :----: | :----: | :----: |
+| Jorge Tejada | (Scrum Master) | 8 |
+| Stephan Vargas | (Product Owner) | 8 |
+| Gianfranco Salvatierra | (Scrum Team) | 8 |
+|  | Total | 24 |
+
+
