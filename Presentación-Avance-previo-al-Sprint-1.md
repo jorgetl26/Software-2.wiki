@@ -78,7 +78,7 @@ Foto 3
 8. Prototipos
 -------------------------------------------------------------------------------------------------------
 
-[Prototipos](https://drive.google.com/open?id=0B6D0FYwGnWCpU2pYUDV0TUFqanc "Prototipos")
+[Prototipos](https://drive.google.com/file/d/0B2xtZ4DVwH7XMXRoOVpQTGx1RG8/view?usp=sharing "Prototipos")
 
 9. Diagramas de caso de uso
 -------------------------------------------------------------------------------------------------------
