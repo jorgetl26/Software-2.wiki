@@ -71,15 +71,13 @@ Obtenemos que podemos trabajar en 12 puntos por sprint
 
 | Nombre de la Tarea | ID Historia | Responsable
 | :----: | :----: | :----: |
-| Documentación solicitada en el siguiente entregable. | 8 | Invertir tiempo planificado en capacitación. |
-| Analizar el negocio para armar el edt. | 1 | Invertir tiempo planificado en capacitación. |
-| Diseñar modelo entidad relación | 1 | Planificar tiempos con anticipación. |
-| Hacer ejercicio practico para reaprender android. | 1 | Planificar el mapa conceptual con tiempo. |
-| Definir patron de diseño y orden para programar | 1 | Planificar campaña publicitaria a traves de Redes Sociales. |
+| Documentación solicitada en el siguiente entregable. | 1 | 5 |
+| Hacer ejercicios prácticos para re aprender android. | 1 | 2 |
+| Crear objetos entidad con logica de JPA para acceder y persistir en la base de datos | 2 | 2 |
 | Preparar ambiente de desarrollo | 1 | Tomar horas planificadas para la capacitación. |
-| Hacer frontend de ingresar al sistema |2 | Tomar horas planificadas para la capacitación. |
-| Hacer backend de ingresar al sistema | 2 | Tomar horas planificadas para la capacitación. |
-| Investigar logueo con facebook |2 | Tomar horas planificadas para la capacitación. |
+| Hacer frontend de ingresar al sistema |1 | 1 |
+| Hacer backend de ingresar al sistema | 1 | 1 |
+| Investigar logueo con facebook |2 | 1 |
 
 
 
