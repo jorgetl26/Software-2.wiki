@@ -49,12 +49,29 @@ Foto 3
 | 10 | i. Gestionar veterinarios por razas de perro | Planeado | 3 | 3 | 3 | 3 | 4 | 7 | Elegir la opción veterinarias y consultar por una de ellas. | El usuario podrá ver las veterinarias que contraten nuestro servicio. Se mostrará el nombre de la veterinaria con logo, un link a la pagina de facebook o pagina web, numero telefonico, correo, dirección. |
 | 11 | j. Gestionar empresas de paseo | Planeado | 3 | 3 | 3 | 3 | 4 | 5 | Elegir la opción Paseo y consultar por alguna empresa de Paseos. | El usuario podrá ver las empresas de paseo de perros que contraten nuestro servicio. Se mostrará el nombre de la empresa con el logo, un link a la pagina de facebook o pagina web, numero telefonico, correo, dirección. |
 
+6. Sprint Planning Chart (100%)
+-------------------------------------------------------------------------------------------------------
+
+| Integrantes:| Rol | Dias Disponibles para el presente Sprint (2 Semanas)
+| :----: | :----: | :----: |
+| Jorge Tejada | (Scrum Master) | 8 |
+| Stephan Vargas | (Product Owner) | 8|
+| Gianfranco Salvatierra | (Scrum Team) | 8 |
+|  | Total | 15 |
+
+Considerando que cada integrante trabajará 2 horas diarias se tiene:
+48 horas grupales ----> x
+4 puntos          ----> 1 punto
+Obtenemos que podemos trabajar en 12 puntos por sprint
+
+
 5. Sprint Backlog Inicial (100%)
 -------------------------------------------------------------------------------------------------------
 
 
 | Nombre de la Tarea | ID Historia | Responsable
 | :----: | :----: | :----: |
+| Documentación solicitada en el siguiente entregable. | 8 | Invertir tiempo planificado en capacitación. |
 | Analizar el negocio para armar el edt. | 1 | Invertir tiempo planificado en capacitación. |
 | Diseñar modelo entidad relación | 1 | Planificar tiempos con anticipación. |
 | Hacer ejercicio practico para reaprender android. | 1 | Planificar el mapa conceptual con tiempo. |
@@ -65,15 +82,7 @@ Foto 3
 | Investigar logueo con facebook |2 | Tomar horas planificadas para la capacitación. |
 
 
-6. Sprint Planning Chart (100%)
--------------------------------------------------------------------------------------------------------
 
-| Integrantes:| Rol | Dias Disponibles para el presente Sprint
-| :----: | :----: | :----: |
-| Jorge Tejada | (Scrum Master) | 8 |
-| Stephan Vargas | (Product Owner) | 8 |
-| Gianfranco Salvatierra | (Scrum Team) | 8 |
-|  | Total | 24 |
 
 8. Prototipos
 -------------------------------------------------------------------------------------------------------
