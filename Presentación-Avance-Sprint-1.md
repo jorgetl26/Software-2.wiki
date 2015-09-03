@@ -43,3 +43,15 @@ Proyecto Software 2 Grupo 3 Dog Love
 
 5. Sprint Backlog Inicial (100%)
 -------------------------------------------------------------------------------------------------------
+
+
+| Nombre de la Tarea | ID Historia | Responsable
+| :----: | :----: | :----: |
+| Analizar el negocio para armar el edt. | 1 | Invertir tiempo planificado en capacitación. |
+| Diseñar modelo entidad relación | 1 | Planificar tiempos con anticipación. |
+| Hacer ejercicio practico para reaprender android. | 1 | Planificar el mapa conceptual con tiempo. |
+| Definir patron de diseño y orden para programar | 1 | Planificar campaña publicitaria a traves de Redes Sociales. |
+| Preparar ambiente de desarrollo | 1 | Tomar horas planificadas para la capacitación. |
+| Hacer frontend de ingresar al sistema |2 | Tomar horas planificadas para la capacitación. |
+| Hacer backend de ingresar al sistema | 2 | Tomar horas planificadas para la capacitación. |
+| Investigar logueo con facebook |2 | Tomar horas planificadas para la capacitación. |
