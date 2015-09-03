@@ -37,6 +37,7 @@ Foto 3
 
 | ID de la Historia | Nombre de la Historia | Estado | Jorge | Stephan | Gianfranco | Tamaño | Sprint | "Importancia (1-10)" | Como Probarlo | Descripción |
 | :----: | :----: | :----: | :----: | :----: | :----: | :----: | :----: | :----: | :----: | :----: |
+| 1 | 0. Temas administrativos y de desarrollo inicial Ingresar al sistema | Planeado |5 | 3 | 5 | 5 | 1 | 10 | Configuración de ambiente de desarrollo y documentación solicitada en el curso.
 | 1 | a. Ingresar al sistema | Planeado | 0.5 | 0.5 | 0.5 | 1 | 1 | 7 | Ingreso al sistema logueado con facebook | El usuario ingresará al sistema con correo de facebook y podra elegir el perfil de su mascota. |
 | 2 | b. Registrar al usuario en el sistema | Planeado | 1 | 1 | 1 | 1 | 1 | 7 | Registro automatico con facebook | El usuario se registra con facebook
 | 3 | c. Registrar mascota en el sistema | Planeado | 1 | 1 | 1 | 1 | 1 | 10 | Se podrá registrar varias caracteristicas de los perros como: color, raza, edad, foto y preferencias de perros para cruzar. | El usuario registra a a su mascota indicando nombre, raza, sexo, fecha de nacimiento y foto (con el dueño). (tal vez pedigree) |
@@ -69,13 +70,13 @@ Condierando además que 1 punto equivale a 4 horas. Por regla de tres simple obt
 
 | Nombre de la Tarea | ID Historia | Responsable
 | :----: | :----: | :----: |
-| Documentación solicitada en el siguiente entregable. | 1 | 5 |
-| Hacer ejercicios prácticos para re aprender android. | 1 | 2 |
-| Crear objetos entidad con logica de JPA para acceder y persistir en la base de datos | 2 | 2 |
-| Preparar ambiente de desarrollo | 1 | 1 |
-| Hacer frontend de ingresar al sistema |1 | 1 |
-| Hacer backend de ingresar al sistema | 1 | 1 |
-| Investigar logueo con facebook |2 | 1 |
+| Documentación solicitada en el siguiente entregable. | 0 | Gianfranco y Jorge |
+| Hacer ejercicios prácticos para re aprender android. | 0 | Jorge |
+| Crear objetos entidad con logica de JPA para acceder y persistir en la base de datos | 0 | Stephan |
+| Preparar ambiente de desarrollo | 0 | Stephan |
+| Hacer frontend de ingresar al sistema |1 | Gianfranco |
+| Hacer backend de ingresar al sistema | 1 | Jorge |
+| Investigar logueo con facebook | 1 | Jorge |
 
 
 
