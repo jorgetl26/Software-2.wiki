@@ -4,7 +4,7 @@ Proyecto Software 2 Grupo 3 Dog Love
 1. EDT
 ----------------------------------------------------------------------------------------------
 
-![EDT](http://i.imgur.com/J4uiqxr.png)
+![EDT](http://i.imgur.com/G3hx5j1.png)
 
 2. Gantt
 ----------------------------------------------------------------------------------------------
@@ -72,3 +72,7 @@ Proyecto Software 2 Grupo 3 Dog Love
 
 [Prototipos](https://drive.google.com/open?id=0B6D0FYwGnWCpU2pYUDV0TUFqanc "Prototipos")
 
+9. Diagramas de caso de uso
+-------------------------------------------------------------------------------------------------------
+
+[DCUS](http://i.imgur.com/NNTgooP.png "DCUS")
