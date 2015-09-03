@@ -57,14 +57,10 @@ Foto 3
 | Jorge Tejada | (Scrum Master) | 8 |
 | Stephan Vargas | (Product Owner) | 8|
 | Gianfranco Salvatierra | (Scrum Team) | 8 |
-|  | Total | 15 |
+|  | Total | 24 |
 
-Considerando que cada integrante trabajará 2 horas diarias se tiene:
-***
-
-48 horas grupales ----> x
-4 puntos          ----> 1 punto
-Obtenemos que podemos trabajar en 12 puntos por sprint
+Considerando que cada integrante trabajará 2 horas diarias se obtiene 48 horas grupales por sprint.
+Condierando además que 1 punto equivale a 4 horas. Por regla de tres simple obtenemos que nuestra velocidad o capacidad de puntos por sprint es de 12 puntos.
 
 
 5. Sprint Backlog Inicial (100%)
@@ -76,7 +72,7 @@ Obtenemos que podemos trabajar en 12 puntos por sprint
 | Documentación solicitada en el siguiente entregable. | 1 | 5 |
 | Hacer ejercicios prácticos para re aprender android. | 1 | 2 |
 | Crear objetos entidad con logica de JPA para acceder y persistir en la base de datos | 2 | 2 |
-| Preparar ambiente de desarrollo | 1 | Tomar horas planificadas para la capacitación. |
+| Preparar ambiente de desarrollo | 1 | 1 |
 | Hacer frontend de ingresar al sistema |1 | 1 |
 | Hacer backend de ingresar al sistema | 1 | 1 |
 | Investigar logueo con facebook |2 | 1 |
