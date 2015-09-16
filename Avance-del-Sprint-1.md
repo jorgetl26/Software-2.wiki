@@ -80,8 +80,10 @@ Condierando además que 1 punto equivale a 4 horas. Por regla de tres simple obt
 
 
 7. Progreso en el Burndown Chart y análisis
+-------------------------------------------------------------------------------------------------------
 
 ![Gráficas](http://i.imgur.com/aIpCYGT.png?1)
+
 7. Prototipos
 -------------------------------------------------------------------------------------------------------
 
