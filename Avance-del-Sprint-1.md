@@ -30,7 +30,7 @@ Foto 3
 | Horarios desiguales del equipo. | Conciliar las horas disponibles. | Asistir y respetar los horarios consignados para trabajar |
 | Imposibilidad de asistir a taller android por horas de trabajo/clases. | Investigar alternativas online y en libros | Definir horarios de autoaprendizaje|
 | Mucha exigencia requerida en nuestra práctica profesionales sin previo aviso. | Tener el trabajo listo antes de la fecha indicada para no tener posibles retrasos. | Coordinar con el equipo para tener los presentables lo antes posible.|
-|Requerimientos constantes por retroalimentación del proyecto.| Analizar impacto en Scrum |Asignar o no puntos de historia para retroalimentacion.
+|Requerimientos constantes por retroalimentación del proyecto.| Analizar impacto en Scrum con Product Owner |Asignar o no puntos de historia para retroalimentacion.
 
 4. Product Backlog Inicial (100%)
 -------------------------------------------------------------------------------------------------------
@@ -84,7 +84,8 @@ Condierando además que 1 punto equivale a 4 horas. Por regla de tres simple obt
 7. Prototipos
 -------------------------------------------------------------------------------------------------------
 
-[Prototipos](https://drive.google.com/file/d/0B2xtZ4DVwH7XMXRoOVpQTGx1RG8/view?usp=sharing "Prototipos")
+[Pantallasos en JPG](https://drive.google.com/file/d/0B2xtZ4DVwH7XYThLMlh6MG02Mlk/view?usp=sharing "Pantallasos")
+[Diagrama de flujo en ppt](https://drive.google.com/file/d/0B2xtZ4DVwH7XLWZzcXdnZTZ5dVU/view?usp=sharing "Diagrama de flujo en ppt")
 
 8. Diagramas de caso de uso
 -------------------------------------------------------------------------------------------------------
