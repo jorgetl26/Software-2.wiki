@@ -56,8 +56,8 @@ Foto 3
 | Integrantes:| Rol | Dias Disponibles para el presente Sprint (2 Semanas)
 | :----: | :----: | :----: |
 | Jorge Tejada | (Scrum Master) | 8 |
-| Stephan Vargas | (Product Owner) | 8|
-| Gianfranco Salvatierra | (Scrum Team) | 8 |
+| Stephan Vargas | (Scrum Team) | 8|
+| Gianfranco Salvatierra | (Product Owner) | 8 |
 |  | Total | 24 |
 
 Considerando que cada integrante trabajará 2 horas diarias se obtiene 48 horas grupales por sprint.
@@ -87,7 +87,7 @@ Condierando además que 1 punto equivale a 4 horas. Por regla de tres simple obt
 8. Modelo de Dominio
 -------------------------------------------------------------------------------------------------------
 
-![Modelo de dominio](http://i.imgur.com/koCtYuv.png)
+![Modelo de dominio](http://i.imgur.com/bWsnlct.png)
 
 9. Prototipos
 -------------------------------------------------------------------------------------------------------
