@@ -84,12 +84,17 @@ Condierando además que 1 punto equivale a 4 horas. Por regla de tres simple obt
 
 ![Gráficas](http://i.imgur.com/aIpCYGT.png?1)
 
-7. Prototipos
+8. Modelo de Dominio
+-------------------------------------------------------------------------------------------------------
+
+![Modelo de dominio](http://i.imgur.com/koCtYuv.png)
+
+9. Prototipos
 -------------------------------------------------------------------------------------------------------
 
 [Pantallasos en JPG](https://drive.google.com/file/d/0B2xtZ4DVwH7XYThLMlh6MG02Mlk/view?usp=sharing "Pantallasos")
 [Diagrama de flujo en ppt](https://drive.google.com/file/d/0B2xtZ4DVwH7XLWZzcXdnZTZ5dVU/view?usp=sharing "Diagrama de flujo en ppt")
 
-8. Diagramas de caso de uso
+10. Diagramas de caso de uso
 -------------------------------------------------------------------------------------------------------
 ![DCUS](http://i.imgur.com/NNTgooP.png)
