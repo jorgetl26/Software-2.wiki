@@ -1,0 +1,32 @@
+Proyecto de Ingeniería de Software II - Grupo 3: 'Dog Love'
+====================================
+
+1. Modelo de Dominio
+----------------------------------------------------------------------------------------------
+
+![Modelo de Dominio](http://i.imgur.com/ke1UNNo.jpg?1)
+
+2. Arquitectura en Grande
+----------------------------------------------------------------------------------------------
+
+![Arquitectura en Grande]()
+
+3. Diagrama de Secuencia ('Aceptar Match')
+-----------------------------------------------------------------------------------------------
+
+![Aceptar Match]()
+
+4. Documento de Comunicación
+-------------------------------------------------------------------------------------------------------
+
+![Documento de Comunicación]()
+
+5. Prototipos
+-------------------------------------------------------------------------------------------------------
+
+[Pantallasos en JPG](https://drive.google.com/file/d/0B2xtZ4DVwH7XYThLMlh6MG02Mlk/view?usp=sharing "Pantallasos")
+[Diagrama de flujo en ppt](https://drive.google.com/file/d/0B2xtZ4DVwH7XLWZzcXdnZTZ5dVU/view?usp=sharing "Diagrama de flujo en ppt")
+
+6. Diagramas de caso de uso
+-------------------------------------------------------------------------------------------------------
+![DCUS](http://i.imgur.com/NNTgooP.png)
