@@ -30,3 +30,7 @@ Proyecto de Ingeniería de Software II Grupo 3: 'Dog Love'
 6. Diagramas de caso de uso
 -------------------------------------------------------------------------------------------------------
 ![DCUS](http://i.imgur.com/M1zTkUM.jpg)
+
+7. Historias de Usuario
+-------------------------------------------------------------------------------------------------------
+![Historias de Usuario](http://i.imgur.com/3AVNCd3.jpg)
