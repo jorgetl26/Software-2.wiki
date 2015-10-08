@@ -1,2 +1,1 @@
-# Bienvenido a Ingeniería de 
-# Software II Wiki!
+# Bienvenido a Software II Wiki!
