@@ -9,7 +9,7 @@ Proyecto de Ingeniería de Software II Grupo 3: 'Dog Love'
 2. Arquitectura en Grande
 ----------------------------------------------------------------------------------------------
 
-![Arquitectura en Grande]()
+![Arquitectura en Grande](http://i.imgur.com/FExh7B6.jpg)
 
 3. Diagrama de Secuencia ('Aceptar Match')
 -----------------------------------------------------------------------------------------------
