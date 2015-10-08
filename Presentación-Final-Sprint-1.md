@@ -14,7 +14,7 @@ Proyecto de Ingeniería de Software II Grupo 3: 'Dog Love'
 3. Diagrama de Secuencia ('Aceptar Match')
 -----------------------------------------------------------------------------------------------
 
-![Aceptar Match]()
+![Aceptar Match](http://i.imgur.com/0VyXT0q.jpg)
 
 4. Documento de Comunicación
 -------------------------------------------------------------------------------------------------------
