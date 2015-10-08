@@ -1,4 +1,5 @@
-Proyecto de Ingeniería de Software II - Grupo 3: 'Dog Love'
+Proyecto de Ingeniería de Software II
+Grupo 3: 'Dog Love'
 ====================================
 
 1. Modelo de Dominio
