@@ -34,3 +34,7 @@ Proyecto de Ingeniería de Software II Grupo 3: 'Dog Love'
 7. Historias de Usuario
 -------------------------------------------------------------------------------------------------------
 ![Historias de Usuario](http://i.imgur.com/3AVNCd3.jpg)
+
+8. Weekly Scrum
+-------------------------------------------------------------------------------------------------------
+![Weekly Scrum](http://i.imgur.com/XJenDM5.jpg)
