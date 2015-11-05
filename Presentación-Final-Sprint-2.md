@@ -19,7 +19,7 @@ Proyecto de Ingeniería de Software II Grupo 3: 'Dog Love'
 4. Documento de Comunicación
 -------------------------------------------------------------------------------------------------------
 
-![Documento de Comunicación]()
+![Documento de Comunicación](http://i.imgur.com/SNrUB6x.jpg)
 
 
 
