@@ -22,6 +22,7 @@ Proyecto de Ingeniería de Software II Grupo 3: 'Dog Love'
 ![Documento de Comunicación]()
 
 < Wiki con Gestión de la Configuración >
+-------------------------------------------------------------------------------------------------------
 
 5. Prototipos
 -------------------------------------------------------------------------------------------------------
@@ -38,6 +39,7 @@ Proyecto de Ingeniería de Software II Grupo 3: 'Dog Love'
 ![Historias de Usuario](http://i.imgur.com/3AVNCd3.jpg)
 
 < Wiki con Gestión de la Configuración >
+-------------------------------------------------------------------------------------------------------
 
 8. Reunión Scrum Weakly
 -------------------------------------------------------------------------------------------------------
