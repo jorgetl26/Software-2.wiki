@@ -19,7 +19,7 @@ Proyecto de Ingeniería de Software II Grupo 3: 'Dog Love'
 4. Documento de Comunicación
 -------------------------------------------------------------------------------------------------------
 
-![Documento de Comunicación](http://i.imgur.com/SNrUB6x.jpg)
+![Documento de Comunicación](http://i.imgur.com/DKhapcb.jpg)
 
 
 
@@ -52,4 +52,3 @@ Proyecto de Ingeniería de Software II Grupo 3: 'Dog Love'
 9. Artefactos de la retrospectiva ágil del proyecto
 -------------------------------------------------------------------------------------------------------
 ![Actas](http://i.imgur.com/UtAhBcl.jpg)
-
