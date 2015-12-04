@@ -11,7 +11,6 @@ Proyecto de Ingeniería de Software II Grupo 3: 'Dog Love'
 
 3. Prototipos
 -------------------------------------------------------------------------------------------------------
-
 [Pantallasos en JPG](https://drive.google.com/file/d/0B2xtZ4DVwH7XYThLMlh6MG02Mlk/view?usp=sharing "Pantallasos")
 [Diagrama de flujo en ppt](https://drive.google.com/file/d/0B2xtZ4DVwH7XLWZzcXdnZTZ5dVU/view?usp=sharing "Diagrama de flujo en ppt")
 
